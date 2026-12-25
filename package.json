@@ -1,0 +1,25 @@
+{
+  "name": "primo-interview-question",
+  "version": "1.0.0",
+  "description": "typescript",
+  "main": "index.js",
+  "scripts": {
+    "test": "tsc --target ES2020 --module Node16 --moduleResolution Node16 --types node --outDir .test-build src/index.ts unittest/asc_sort.check.ts && node --test .test-build/unittest/asc_sort.check.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ScUth/Primo-Interview-Question.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ScUth/Primo-Interview-Question/issues"
+  },
+  "homepage": "https://github.com/ScUth/Primo-Interview-Question#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
